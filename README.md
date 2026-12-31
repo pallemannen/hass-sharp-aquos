@@ -1,13 +1,13 @@
 
 # hass-sharp-aquos
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?category=Integration&repository=hass-sharp-aquos&owner=pallemannen)
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=pallemannen&repository=hass-sharp-aquos&category=integration)
 
 Home Assistant integration for Sharp Aquos TVs creating a Media Player entity to control your TV through Home Assistant.
 
 ## Installation
 
-1. Open HACS, search for "Sharp Aquos TV" and install it. Or use the "Open in HACS" button above.
+1. Go to **Settings → Marketplace**, search for "Sharp Aquos TV" and install it. Or use the button above.
 2. Restart Home Assistant.
 3. Go to **Settings → Devices & Services → Add Integration**, search for "Sharp Aquos TV", and fill in:
    - **TV IP address**
@@ -99,9 +99,9 @@ As TVs grew larger and thinner, Sharp replaced the bulky DB9 housing with an RS-
 
 For commercial digital signage displays or interactive conference boards (like the PN-L703B series), Sharp exposes serial controls under a small screw-down service plate on the back cover housing.
 
-## HACS
+## Home Assistant before 2026.11
 
-More info about HACS can be found at https://www.hacs.xyz/
+The Marketplace came with Home Assistant 2026.11, where it replaces HACS. On an older version, install this with [HACS](https://www.hacs.xyz/) instead.
 
 ## Credits
 

@@ -4,6 +4,12 @@ All notable changes to this project are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow the integration's `manifest.json` version.
 
+## [Unreleased]
+
+### Changed
+
+- README: Installation with the Marketplace, which replaces HACS from Home Assistant 2026.11.
+
 ## [0.2.3] - 2026-11-27
 
 ### Fixed
